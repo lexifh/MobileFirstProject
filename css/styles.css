@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family:
+    Segoe UI,
+    Verdana,
+    Arial,
+    sans-serif;
+  margin: 0;
+  padding: 0;
+}
+body,
+a {
+  color: #333;
+}
+header,
+footer {
+  background-color: #f4f4f4;
+}
+header,
+main,
+footer,
+.footerContainer,
+.headerImgTxtContainer {
+  display: flex;
+}
+header,
+main,
+footer,
+.headerImgTxtContainer {
+  flex-direction: column;
+  align-items: center;
+}
+header,
+footer,
+nav {
+  width: 100%;
+}
+nav ul {
+  padding: 0 10px;
+  list-style: none;
+}
+nav li {
+  text-align: center;
+  margin: 5px 0;
+  background-color: #fff;
+}
+nav a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 10px;
+}
+main,
+header p {
+  padding: 20px;
+}
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+img {
+  width: 100%;
+  max-width: 600px;
+}
+header img {
+  width: 70%;
+  max-width: 300px;
+}
+header p,
+section {
+  text-align: center;
+}
+.studentName {
+  font-size: 1.5em;
+  font-weight: bold;
+  padding: 10px 0;
+}
+@media screen and (min-width: 768px) {
+  header {
+    height: 30vh;
+  }
+  nav ul {
+    display: flex;
+    justify-content: center;
+  }
+  nav li {
+    margin: 0 10px;
+    background-color: transparent;
+  }
+  .headerImgTxtContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+  .headerImgTxtContainer img {
+    order: 1;
+  }
+}
+@media screen and (min-width: 1024px) {
+}

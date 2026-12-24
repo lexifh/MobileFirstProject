@@ -18,11 +18,10 @@ header,
 footer {
   background-color: #f4f4f4;
 }
-header,
-main,
-footer,
-.footerContainer,
-.headerImgTxtContainer {
+h1 {
+  font-size: 1.5em;
+}
+.flexContainer {
   display: flex;
 }
 header,

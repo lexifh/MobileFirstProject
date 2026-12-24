@@ -56,7 +56,6 @@ header p {
 }
 main {
   max-width: 1200px;
-  margin: 0 auto;
 }
 img {
   width: 100%;
@@ -75,9 +74,12 @@ section {
   font-weight: bold;
   padding: 10px 0;
 }
+.centerContent {
+  margin: 0 auto;
+}
 @media screen and (min-width: 768px) {
   header {
-    height: 30vh;
+    min-height: 30vh;
   }
   nav ul {
     display: flex;
@@ -98,15 +100,35 @@ section {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: space-around;
   }
   .headerImgTxtContainer {
     display: flex;
     flex-direction: row;
-    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    padding: 30px 30px;
   }
   .headerImgTxtContainer img {
+    flex: 0 0 40%;
     order: 1;
+    width: 40%;
+    max-width: 400px;
+  }
+  .headerImgTxtContainer p {
+    flex: 0 0 55%;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+    align-self: stretch;
+  }
+  .headerImgTxtContainer > * {
+    margin: 10px;
+  }
+  main {
+    width: 100%;
   }
 }
 @media screen and (min-width: 1024px) {

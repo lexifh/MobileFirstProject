@@ -87,6 +87,19 @@ section {
     margin: 0 10px;
     background-color: transparent;
   }
+  article {
+    width: 45%;
+    margin: 10px;
+  }
+  .fullSpace {
+    flex: 0 0 100%;
+  }
+  .flexContainer section {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
   .headerImgTxtContainer {
     display: flex;
     flex-direction: row;
